@@ -1,4 +1,4 @@
-# Sportradar (sportradar)
+# Sportradar
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,185 +66,204 @@
 
 Sportradar is the world's leading sports technology company, providing comprehensive sports data APIs delivering real-time scores, statistics, odds, and content for over 80 sports and 500 leagues worldwide. Their APIs serve media companies, sportsbooks, fantasy sports platforms, and sports technology companies with structured data covering NBA, NFL, MLB, NHL, soccer, tennis, golf, esports, and hundreds of other sports. Sportradar APIs use REST with API key authentication and deliver JSON and XML responses.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/sportradar/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/sportradar/refs/heads/main/apis.yml)
+**Areas:** Data · Esports · Fantasy Sports · HTTP Chunked · Media · Push · Real-Time · Sports · Sports Data · Statistics · Streaming
 
-## Scope
+## Sportradar on APIs.io
 
-- **Type:** Index
+Everything profiled for Sportradar is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sportradar/](https://apis.io/providers/sportradar/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (14)
 
-- Data
-- Esports
-- Fantasy Sports
-- HTTP Chunked
-- Media
-- Push
-- Real-Time
-- Sports
-- Sports Data
-- Statistics
-- Streaming
+- [Sportradar NBA API](https://apis.io/apis/sportradar/nba-api/) — Provides comprehensive NBA data including real-time play-by-play, box scores, standings, team and player statistics, schedules, and injury reports. Covers…
+- [Sportradar NFL API](https://apis.io/apis/sportradar/nfl-api/) — Delivers detailed NFL data including game summaries, play-by-play, drive charts, team and player statistics, schedules, standings, and depth charts.…
+- [Sportradar Soccer API](https://apis.io/apis/sportradar/soccer-api/) — Covers 500+ soccer competitions globally, providing live match data, match timelines, team and player statistics, standings, tournament coverage, and…
+- [Sportradar Odds API](https://apis.io/apis/sportradar/odds-api/) — Provides pre-match and live odds comparison data from major sportsbooks worldwide, including opening lines, closing lines, and line movement history for…
+- [Sportradar Competitors API](https://apis.io/apis/sportradar/sportradar-competitors-api/) — Team and player profiles, rosters, and biographical information.
+- [Sportradar NBA Push API](https://apis.io/apis/sportradar/sportradar-nba-push-api/) — NBA Push Feeds deliver real-time play-by-play events, statistics, clock updates, and draft activity over HTTP chunked streaming.
+- [Sportradar NFL Push API](https://apis.io/apis/sportradar/sportradar-nfl-push-api/) — NFL Push Feeds deliver real-time game events, statistics, pulse messages, and draft activity over HTTP chunked streaming.
+- [Sportradar NHL Push API](https://apis.io/apis/sportradar/sportradar-nhl-push-api/) — NHL Push Feeds deliver real-time game events, statistics, and enriched clock data over HTTP chunked streaming.
+- [Sportradar Schedules API](https://apis.io/apis/sportradar/sportradar-schedules-api/) — Retrieve daily, weekly, and seasonal schedules for sports competitions.
+- [Sportradar Scores API](https://apis.io/apis/sportradar/sportradar-scores-api/) — Access live and historical game scores and match results.
+- [Sportradar Soccer Push API](https://apis.io/apis/sportradar/sportradar-soccer-push-api/) — Soccer Push Feeds deliver real-time match events and statistics over HTTP chunked streaming for 500+ competitions worldwide.
+- [Sportradar Standings API](https://apis.io/apis/sportradar/sportradar-standings-api/) — League and tournament standings, rankings, and tables.
+- [Sportradar Statistics API](https://apis.io/apis/sportradar/sportradar-statistics-api/) — Team and player performance statistics across competitions and seasons.
+- [Sportradar WNBA Push API](https://apis.io/apis/sportradar/sportradar-wnba-push-api/) — WNBA Push Feeds deliver real-time game events, statistics, and clock updates over HTTP chunked streaming.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2024-12-25
-- **Modified:** 2026-05-29
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### Sportradar Sports Data API
+GraphQL schemas.
 
-Comprehensive sports data API providing real-time scores, statistics, odds, and content covering 80+ sports, 500+ leagues, and 750,000+ annual events in JSON and XML formats. Supports live score feeds, historical statistics, player and team profiles, schedules, standings, and odds comparison across markets.
+- [Moved to /providers/sportradar/](https://apis.io/graphqls/sportradar/sportradar-graphql/)
 
-- **Human URL:** [https://developer.sportradar.com/](https://developer.sportradar.com/)
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Data
-- Real-Time
-- Sports
-- Statistics
+- [Sportradar Agentic Access](https://apis.io/agentic-access/sportradar/sportradar-agentic-access/)
 
-#### Properties
+#### JSON Schema (16)
 
-- [Documentation](https://developer.sportradar.com/docs/read/Home)
-- [Getting Started](https://developer.sportradar.com/getting-started/docs/get-started)
-- [OpenAPI](openapi/sportradar-sports-data-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sportradar-sports-data.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-sports-data.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-### Sportradar NBA API
+- [Competition](https://apis.io/schemas/sportradar/sportradar-competition/)
+- [Sportradar Competitor](https://apis.io/schemas/sportradar/sportradar-competitor/)
+- [ConferenceStandings](https://apis.io/schemas/sportradar/sportradar-conferencestandings/)
+- [DailySchedule](https://apis.io/schemas/sportradar/sportradar-dailyschedule/)
+- [GameSummary](https://apis.io/schemas/sportradar/sportradar-gamesummary/)
+- [PlayerProfile](https://apis.io/schemas/sportradar/sportradar-playerprofile/)
+- [ScheduledGame](https://apis.io/schemas/sportradar/sportradar-scheduledgame/)
+- [Sportradar Sport Event](https://apis.io/schemas/sportradar/sportradar-sport-event/)
+- [SportEvent](https://apis.io/schemas/sportradar/sportradar-sportevent/)
+- [SportEventStatus](https://apis.io/schemas/sportradar/sportradar-sporteventstatus/)
+- [SportEventSummary](https://apis.io/schemas/sportradar/sportradar-sporteventsummary/)
+- [Standings](https://apis.io/schemas/sportradar/sportradar-standings/)
+- [TeamRef](https://apis.io/schemas/sportradar/sportradar-teamref/)
+- [TeamScore](https://apis.io/schemas/sportradar/sportradar-teamscore/)
+- [TeamStanding](https://apis.io/schemas/sportradar/sportradar-teamstanding/)
+- [Venue](https://apis.io/schemas/sportradar/sportradar-venue/)
 
-Provides comprehensive NBA data including real-time play-by-play, box scores, standings, team and player statistics, schedules, and injury reports. Covers both regular season and playoffs with live game feeds and historical data.
+#### JSON Structure (2)
 
-- **Human URL:** [https://developer.sportradar.com/docs/read/basketball/NBA_v8](https://developer.sportradar.com/docs/read/basketball/NBA_v8)
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Sportradar Sport Event Structure](https://apis.io/json-structure/sportradar/sportradar-sport-event-structure/)
+- [Sportradar Structure](https://apis.io/json-structure/sportradar/sportradar-structure/)
 
-- Basketball
-- NBA
-- Real-Time
-- Sports
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://developer.sportradar.com/docs/read/basketball/NBA_v8)
-- [Postman Collection](collections/sportradar-push-feeds.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-push-feeds.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/sportradar-sports-data.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-sports-data.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Sportradar Context](https://apis.io/jsonld/sportradar/sportradar-context/)
 
-### Sportradar NFL API
+#### Vocabulary (1)
 
-Delivers detailed NFL data including game summaries, play-by-play, drive charts, team and player statistics, schedules, standings, and depth charts. Supports live feeds and historical season data.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://developer.sportradar.com/docs/read/american_football/NFL_v7](https://developer.sportradar.com/docs/read/american_football/NFL_v7)
+- [Sportradar Vocabulary](https://apis.io/vocabularies/sportradar/sportradar-vocabulary/)
 
-#### Tags
+#### Examples (3)
 
-- American Football
-- NFL
-- Real-Time
-- Sports
+Example requests and responses.
 
-#### Properties
+- [Sportradar Get Nba Daily Schedule Example](https://apis.io/examples/sportradar/sportradar-get-nba-daily-schedule-example/)
+- [Sportradar Get Nba Game Summary Example](https://apis.io/examples/sportradar/sportradar-get-nba-game-summary-example/)
+- [Sportradar Get Soccer Match Summary Example](https://apis.io/examples/sportradar/sportradar-get-soccer-match-summary-example/)
 
-- [Documentation](https://developer.sportradar.com/docs/read/american_football/NFL_v7)
-- [Postman Collection](collections/sportradar-push-feeds.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-push-feeds.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/sportradar-sports-data.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-sports-data.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (12)
 
-### Sportradar Soccer API
+Postman and Open Collection request collections.
 
-Covers 500+ soccer competitions globally, providing live match data, match timelines, team and player statistics, standings, tournament coverage, and detailed competition data for leagues like Premier League, La Liga, Bundesliga, Champions League, and more.
+- [Sportradar Push Feeds Competitors API](https://apis.io/collections/sportradar/open-sportradar-competitors-api/)
+- [Sportradar Push Feeds Competitors NBA Push API](https://apis.io/collections/sportradar/open-sportradar-nba-push-api/)
+- [Sportradar Push Feeds Competitors NFL Push API](https://apis.io/collections/sportradar/open-sportradar-nfl-push-api/)
+- [Sportradar Push Feeds Competitors NHL Push API](https://apis.io/collections/sportradar/open-sportradar-nhl-push-api/)
+- [Sportradar Push Feeds API](https://apis.io/collections/sportradar/open-sportradar-push-feeds/)
+- [Sportradar Push Feeds Competitors Schedules API](https://apis.io/collections/sportradar/open-sportradar-schedules-api/)
+- [Sportradar Push Feeds Competitors Scores API](https://apis.io/collections/sportradar/open-sportradar-scores-api/)
+- [Sportradar Push Feeds Competitors Soccer Push API](https://apis.io/collections/sportradar/open-sportradar-soccer-push-api/)
+- [Sportradar Sports Data API](https://apis.io/collections/sportradar/open-sportradar-sports-data/)
+- [Sportradar Push Feeds Competitors Standings API](https://apis.io/collections/sportradar/open-sportradar-standings-api/)
+- [Sportradar Push Feeds Competitors Statistics API](https://apis.io/collections/sportradar/open-sportradar-statistics-api/)
+- [Sportradar Push Feeds Competitors WNBA Push API](https://apis.io/collections/sportradar/open-sportradar-wnba-push-api/)
 
-- **Human URL:** [https://developer.sportradar.com/docs/read/soccer/Soccer_v4](https://developer.sportradar.com/docs/read/soccer/Soccer_v4)
+#### Governance rules (2)
 
-#### Tags
+Spectral rulesets for the provider's contracts.
 
-- Real-Time
-- Soccer
-- Sports
-- Statistics
+- [Sportradar — jsonschema rules](https://apis.io/rules/sportradar/sportradar-jsonschema-spectral-rules/)
+- [Sportradar API Rules](https://apis.io/rules/sportradar/sportradar-rules/)
 
-#### Properties
+#### Security (2)
 
-- [Documentation](https://developer.sportradar.com/docs/read/soccer/Soccer_v4)
-- [Postman Collection](collections/sportradar-push-feeds.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-push-feeds.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/sportradar-sports-data.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-sports-data.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Authentication, trust centre, and vulnerability disclosure.
 
-### Sportradar Odds API
+- [Sportradar Authentication](https://apis.io/security/sportradar/sportradar-authentication/)
+- [Sportradar Domain Security](https://apis.io/security/sportradar/sportradar-domain-security/)
 
-Provides pre-match and live odds comparison data from major sportsbooks worldwide, including opening lines, closing lines, and line movement history for sports betting applications and analytics platforms.
+#### Plans and pricing (1)
 
-- **Human URL:** [https://developer.sportradar.com/docs/read/odds_comparison/Odds_Comparison_v2](https://developer.sportradar.com/docs/read/odds_comparison/Odds_Comparison_v2)
+Published plans, tiers and prices.
 
-#### Tags
+- [Sportradar Plans Pricing](https://apis.io/plans/sportradar/sportradar-plans-pricing/)
 
-- Betting
-- Odds
-- Sports
-- Sportsbook
+#### Rate limits (1)
 
-#### Properties
+Published request limits.
 
-- [Documentation](https://developer.sportradar.com/docs/read/odds_comparison/Odds_Comparison_v2)
-- [Postman Collection](collections/sportradar-push-feeds.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-push-feeds.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/sportradar-sports-data.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-sports-data.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Sportradar Rate Limits](https://apis.io/rate-limits/sportradar/sportradar-rate-limits/)
 
-### Sportradar Push Feeds API
+#### FinOps (1)
 
-Real-time streaming surface delivered over HTTP chunked transfer encoding for NFL, NBA, NHL, WNBA, and Soccer. Push Feeds emit JSON events, statistics, clock updates, and draft activity on a long-lived HTTP connection, with a five-second heartbeat when no new content is available. Push Feeds are available to Sportradar Realtime customers as an add-on to the RESTful Sports Data APIs and are intended to complement, not replace, the request/response APIs.
+What the API costs to run, by operation.
 
-- **Human URL:** [https://developer.sportradar.com/getting-started/docs/get-started](https://developer.sportradar.com/getting-started/docs/get-started)
+- [Sportradar Finops](https://apis.io/finops/sportradar/sportradar-finops/)
 
-#### Tags
+## Where to find this API
 
-- Streaming
-- Push
-- Real-Time
-- Sports
-- HTTP Chunked
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Properties
-
-- [Documentation](https://developer.sportradar.com/getting-started/docs/get-started)
-- [Documentation](https://developer.sportradar.com/football/docs/nfl-ig-push)
-- [Documentation](https://developer.sportradar.com/basketball/docs/nba-ig-push)
-- [Documentation](https://developer.sportradar.com/ice-hockey/docs/nhl-ig-push)
-- [Documentation](https://developer.sportradar.com/basketball/docs/wnba-ig-push)
-- [Documentation](https://developer.sportradar.com/soccer/docs/soccer-ig-push)
-- [OpenAPI](openapi/sportradar-push-feeds-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sportradar-push-feeds.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sportradar-push-feeds.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/sportradar)
-- [LinkedIn](https://www.linkedin.com/company/sportradar)
-- [Portal](https://developer.sportradar.com/)
-- [Documentation](https://developer.sportradar.com/docs/read/Home)
-- [Getting Started](https://developer.sportradar.com/getting-started/docs/get-started)
 - [Website](https://sportradar.com/)
-- [Blog](https://sportradar.com/blog/)
+- [Documentation](https://developer.sportradar.com/docs/read/Home)
+- [Getting started](https://developer.sportradar.com/getting-started/docs/get-started)
 - [Pricing](https://developer.sportradar.com/getting-started/docs/pricing)
-- [Status Page](https://status.sportradar.com/)
 - [Support](https://developer.sportradar.com/docs/read/Home#support)
-- [JSON Schema](json-schema/sportradar-sport-event-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/sportradar-competitor-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/sportradar-sport-event-structure.json)
-- [JSON-LD](json-ld/sportradar-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/sportradar-rules.yml)
-- [Vocabulary](vocabulary/sportradar-vocabulary.yml)
-- [L L Ms Txt](https://developer.sportradar.com/llms.txt)
+- [Blog](https://sportradar.com/blog/)
+- [GitHub](https://github.com/sportradar)
+- [Status](https://status.sportradar.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 36.0** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 56.1 |
+| Contract governance | 27.3 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 39.3 |
+| Access clarity | 10.5 |
+
+**Agent readiness 20.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sportradar/](https://apis.io/providers/sportradar/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sportradar: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sportradar/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
