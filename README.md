@@ -93,30 +93,28 @@ Everything profiled for Sportradar is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/sportradar/](https://apis.io/graphqls/sportradar/sportradar-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Sportradar Agentic Access](https://apis.io/agentic-access/sportradar/sportradar-agentic-access/)
 
-#### JSON Schema (16)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
 - [Competition](https://apis.io/schemas/sportradar/sportradar-competition/)
 - [Sportradar Competitor](https://apis.io/schemas/sportradar/sportradar-competitor/)
 - [ConferenceStandings](https://apis.io/schemas/sportradar/sportradar-conferencestandings/)
+- [DailySchedule](https://apis.io/schemas/sportradar/sportradar-daily-schedule/)
 - [DailySchedule](https://apis.io/schemas/sportradar/sportradar-dailyschedule/)
+- [GameSummary](https://apis.io/schemas/sportradar/sportradar-game-summary/)
 - [GameSummary](https://apis.io/schemas/sportradar/sportradar-gamesummary/)
+- [PlayerProfile](https://apis.io/schemas/sportradar/sportradar-player-profile/)
 - [PlayerProfile](https://apis.io/schemas/sportradar/sportradar-playerprofile/)
 - [ScheduledGame](https://apis.io/schemas/sportradar/sportradar-scheduledgame/)
 - [Sportradar Sport Event](https://apis.io/schemas/sportradar/sportradar-sport-event/)
+- [SportEventSummary](https://apis.io/schemas/sportradar/sportradar-sport-event-summary/)
 - [SportEvent](https://apis.io/schemas/sportradar/sportradar-sportevent/)
 - [SportEventStatus](https://apis.io/schemas/sportradar/sportradar-sporteventstatus/)
 - [SportEventSummary](https://apis.io/schemas/sportradar/sportradar-sporteventsummary/)
@@ -209,26 +207,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://sportradar.com/)
 - [Documentation](https://developer.sportradar.com/docs/read/Home)
 - [Getting started](https://developer.sportradar.com/getting-started/docs/get-started)
-- [Pricing](https://developer.sportradar.com/getting-started/docs/pricing)
 - [Support](https://developer.sportradar.com/docs/read/Home#support)
-- [Blog](https://sportradar.com/blog/)
+- [Blog](https://sportradar.com/tag/blog/)
+- [Terms of service](https://sportradar.com/ads-challenge/terms-conditions/)
+- [Privacy policy](https://sportradar.com/privacy-notice/)
 - [GitHub](https://github.com/sportradar)
 - [Status](https://status.sportradar.com/)
 
 ## API Evangelist rating
 
-**Kin Score 36.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 56.1 |
+| Contract quality | 63.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 39.3 |
-| Access clarity | 10.5 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 4.3 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -239,7 +238,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -251,8 +250,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sportradar/](https://apis.io/providers/sportradar/).
 
